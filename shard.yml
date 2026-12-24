@@ -1,0 +1,7 @@
+name: ara4099
+version: 1.0.0
+description: ARA 4099 Celebration Atlas catalog hub (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
